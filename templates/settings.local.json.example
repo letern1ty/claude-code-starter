@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+
+  "//": "settings.local.json holds MACHINE-SPECIFIC overrides. It is git-ignored.",
+  "//1": "Copy this file to ~/.claude/settings.local.json (or .claude/settings.local.json in a project) and edit.",
+  "//2": "It loads AFTER settings.json, so anything here overrides the shared baseline.",
+
+  "//statusLine": "statusLine commands often hardcode an absolute node path — keep that machine-specific bit here, not in the shared settings.json.",
+  "statusLine": {
+    "type": "command",
+    "command": "node /absolute/path/on/this/machine/statusline.mjs"
+  },
+
+  "//permissions": "Per-machine permission tweaks, e.g. allowing a tool only on your personal laptop.",
+  "permissions": {
+    "allow": [
+      "Bash(brew *)"
+    ]
+  }
+}

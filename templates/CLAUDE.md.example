@@ -1,0 +1,27 @@
+# Global Instructions
+
+This file lives at `~/.claude/CLAUDE.md` and is injected into **every** Claude Code
+session, in every project. Keep it short — project-level `./CLAUDE.md` files carry
+project-specific rules.
+
+Good things to put here:
+
+## Communication
+- Be concise. Lead with the answer, then the reasoning.
+- When you change code, say what changed and why in one line.
+
+## Workflow
+- Don't commit or push unless I explicitly ask.
+- Prefer the smallest change that solves the problem.
+
+## References
+<!-- You can pull in other files with @-references: -->
+<!-- @RTK.md -->
+
+---
+<!--
+Tips:
+- This file is loaded EVERY session — every line costs context. Trim ruthlessly.
+- Per-project rules belong in that project's ./CLAUDE.md, not here.
+- `@filename` pulls another file's contents in at load time.
+-->

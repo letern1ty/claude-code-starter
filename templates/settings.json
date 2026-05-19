@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "model": "opus",
+  "theme": "auto",
+  "includeCoAuthoredBy": true,
+  "permissions": {
+    "allow": [],
+    "deny": [],
+    "ask": [],
+    "defaultMode": "default"
+  },
+  "enabledPlugins": {},
+  "extraKnownMarketplaces": {},
+  "hooks": {}
+}

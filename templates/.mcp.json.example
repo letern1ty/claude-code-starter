@@ -1,0 +1,24 @@
+{
+  "//": "MCP server config. Copy to ~/.claude/.mcp.json (git-ignored) and fill in real values.",
+  "//security": "NEVER hardcode tokens here. Use ${ENV_VAR} and export the real value in your shell profile.",
+
+  "mcpServers": {
+    "//example-stdio": "A local (stdio) MCP server launched as a subprocess.",
+    "figma": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/figma-mcp-server"],
+      "env": {
+        "FIGMA_ACCESS_TOKEN": "${FIGMA_ACCESS_TOKEN}"
+      }
+    },
+
+    "//example-http": "A remote (HTTP/SSE) MCP server.",
+    "example-remote": {
+      "type": "http",
+      "url": "https://mcp.example.com/sse",
+      "headers": {
+        "Authorization": "Bearer ${EXAMPLE_MCP_TOKEN}"
+      }
+    }
+  }
+}

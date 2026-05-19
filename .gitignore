@@ -1,0 +1,68 @@
+# ════════════════════════════════════════════════════════════════
+#  SECRETS — never commit. This block is the whole point.
+# ════════════════════════════════════════════════════════════════
+.mcp.json
+**/.mcp.json
+*.credentials
+*.credentials.*
+.credentials.json
+settings.local.json
+**/settings.local.json
+*.token
+*.secret
+.env
+.env.*
+!.env.example
+
+# ════════════════════════════════════════════════════════════════
+#  Machine state / runtime — specific to one machine, not portable
+# ════════════════════════════════════════════════════════════════
+.claude.json
+**/.claude.json
+.last-cleanup
+.caveman-active
+mcp-needs-auth-cache.json
+
+# ════════════════════════════════════════════════════════════════
+#  Caches — regenerated automatically, large, pointless to track
+# ════════════════════════════════════════════════════════════════
+cache/
+*-cache/
+*-cache.json
+stats-cache.json
+image-cache/
+paste-cache/
+shell-snapshots/
+file-history/
+backups/
+
+# ════════════════════════════════════════════════════════════════
+#  Session data — large (can be 100s of MB), machine-local
+# ════════════════════════════════════════════════════════════════
+projects/
+sessions/
+session-env/
+tasks/
+telemetry/
+history.jsonl
+ide/
+plans/
+
+# ════════════════════════════════════════════════════════════════
+#  Plugins — auto-reinstalled from marketplaces in settings.json
+# ════════════════════════════════════════════════════════════════
+plugins/
+
+# ════════════════════════════════════════════════════════════════
+#  Local install backups produced by scripts/install.sh
+# ════════════════════════════════════════════════════════════════
+*.backup.*
+.claude.backup.*
+
+# ════════════════════════════════════════════════════════════════
+#  OS / editor noise
+# ════════════════════════════════════════════════════════════════
+.DS_Store
+Thumbs.db
+*.swp
+*~
