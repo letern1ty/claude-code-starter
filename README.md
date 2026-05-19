@@ -183,6 +183,14 @@ Hook recipes, skill examples, and platform fixes are all welcome. See **[CONTRIB
 
 [MIT](LICENSE) — use it, fork it, ship it.
 
+## ⭐ Star History
+
+If this saved you some setup pain, a star helps others find it.
+
+<a href="https://star-history.com/#letern1ty/claude-code-starter&Date">
+  <img src="https://api.star-history.com/svg?repos=letern1ty/claude-code-starter&type=Date" alt="Star History Chart" width="600">
+</a>
+
 ---
 
 <p align="center"><sub>Not affiliated with Anthropic. "Claude" and "Claude Code" are trademarks of Anthropic.</sub></p>
