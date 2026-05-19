@@ -79,7 +79,7 @@ re-create them on the new machine.
 # 1. Install Claude Code, then log in.
 
 # 2. Clone your fork of this starter and run the installer.
-git clone https://github.com/<you>/claude-code-starter.git
+git clone https://github.com/letern1ty/claude-code-starter.git
 cd claude-code-starter
 ./scripts/install.sh
 

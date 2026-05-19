@@ -23,6 +23,37 @@
 
 ---
 
+## 🎬 Demo
+
+One command backs up your current config and applies the templates — with a
+`--dry-run` so you can see exactly what it does first:
+
+```console
+$ ./scripts/install.sh --dry-run
+  (dry-run: nothing will be written)
+
+1. Back up existing ~/.claude
+  [dry-run] cp -R ~/.claude ~/.claude.backup.20260519-101500
+
+2. Install settings.json
+  [dry-run] installed templates/settings.json
+
+3. Install global CLAUDE.md
+  [dry-run] installed templates/CLAUDE.md.example -> CLAUDE.md
+
+4. Link example skills
+  [dry-run] linked skill 'hello-world'
+
+Done.
+  Next steps (git-ignored — keep secrets here):
+    cp templates/.mcp.json.example ~/.claude/.mcp.json
+    ...
+  (dry-run complete — re-run without --dry-run to apply)
+```
+
+<!-- Want an animated GIF here? Install vhs (`brew install vhs`), run
+     `vhs docs/demo.tape`, then add:  ![demo](docs/demo.gif)  above. -->
+
 ## Why this exists
 
 You set up Claude Code just right — a tuned `settings.json`, a few hooks, custom skills, an MCP server or two. Then you get a new laptop, or a teammate asks "how do I get your setup?", and you realize all that config lives in scattered files under `~/.claude/` with **machine-specific paths and secrets baked in**.
@@ -45,7 +76,7 @@ You set up Claude Code just right — a tuned `settings.json`, a few hooks, cust
 
 ```bash
 # 1. Use this template (click "Use this template" on GitHub) or clone it
-git clone https://github.com/<you>/claude-code-starter.git
+git clone https://github.com/letern1ty/claude-code-starter.git
 cd claude-code-starter
 
 # 2. Preview what the installer would do — no changes made
