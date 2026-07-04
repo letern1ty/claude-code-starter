@@ -128,6 +128,13 @@ claude-code-starter/
     └── faq.md
 ```
 
+## 🧩 Skills
+
+| Skill | What it does | Invoke |
+| --- | --- | --- |
+| `hello-world` | Minimal example skill — a template for authoring your own | `/hello-world` |
+| `platform-ui` | Greenfield platform development workflow on shadcn/ui + Tailwind CSS v4: input contract, applicability detection (auto-exits on antd/MUI legacy projects), staged P0–P6 pipeline, registry guide with auth fallback, Radix Colors token mapping, PR-ready quality checklist | `/platform-ui <your platform brief>` |
+
 ## 🧰 What's inside
 
 ### Settings (`templates/settings.json`)

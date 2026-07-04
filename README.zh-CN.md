@@ -94,6 +94,13 @@ claude-code-starter/
     └── faq.md
 ```
 
+## 🧩 内置 Skills
+
+| Skill | 功能 | 触发 |
+| --- | --- | --- |
+| `hello-world` | 最小示例 skill，可作为编写自己 skill 的模板 | `/hello-world` |
+| `platform-ui` | 基于 shadcn/ui + Tailwind CSS v4 的新平台（greenfield）开发工序：输入契约、适用性检测（antd/MUI 存量项目自动退出）、P0–P6 阶段合同、registry 指南（含鉴权降级）、Radix Colors token 映射、可贴 PR 的质量清单 | `/platform-ui <平台需求一句话>` |
+
 ## 🧰 内容一览
 
 | 模块 | 说明 | 文档 |
