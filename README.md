@@ -110,8 +110,12 @@ claude-code-starter/
 │   ├── .mcp.json.example         # MCP servers, env-var placeholders only
 │   └── CLAUDE.md.example         # global instructions
 ├── skills/
-│   └── hello-world/              # a working example skill
-│       └── SKILL.md
+│   ├── hello-world/              # a working example skill
+│   │   └── SKILL.md
+│   └── platform-ui/              # shadcn + Tailwind v4 greenfield platform workflow
+│       ├── SKILL.md
+│       ├── references/           # design tokens · component map · registry guide
+│       └── assets/               # quality checklist
 ├── scripts/
 │   ├── install.sh                # bootstrap a machine (with --dry-run)
 │   └── backup.sh                 # snapshot ~/.claude safely

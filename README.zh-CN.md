@@ -80,7 +80,8 @@ claude-code-starter/
 │   ├── .mcp.json.example         # MCP 服务，只有环境变量占位符
 │   └── CLAUDE.md.example         # 全局指令
 ├── skills/
-│   └── hello-world/              # 可用的示例技能
+│   ├── hello-world/              # 可用的示例技能
+│   └── platform-ui/              # shadcn + Tailwind v4 新平台开发工序 skill
 ├── scripts/
 │   ├── install.sh                # 引导安装（支持 --dry-run）
 │   └── backup.sh                 # 安全快照 ~/.claude

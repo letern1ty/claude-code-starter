@@ -3,6 +3,14 @@
 All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [Unreleased]
+
+### Added
+- `skills/platform-ui/` — shadcn/ui + Tailwind CSS v4 greenfield platform
+  development workflow: input contract, applicability detection (exits on
+  antd/MUI legacy projects), P0-P6 staged pipeline, registry guide with
+  auth fallback, Radix Colors token mapping, quality checklist.
+
 ## [1.0.0] — 2026-05-19
 
 ### Added
